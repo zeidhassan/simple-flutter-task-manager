@@ -1,28 +1,25 @@
 # Task Manager App (Flutter)
 
-## Submission Overview
+## Overview
 
-This repository contains a Flutter mobile application developed for the Flutter Development Intern technical assessment.
+This repository contains a Flutter mobile application.
 
-The submission focuses on:
+The app focuses on:
 - Correct task management functionality (CRUD + completion state)
 - Clean project structure and code organization
 - Local persistence
 - Clear UI implementation
 - Documentation and reproducibility
 
-## Assessment Coverage
+## Coverage
 
-### Required Features
+### Features
 
 - Task list screen (title, description, status, created date)
 - Add task
 - Edit task
 - Delete task with confirmation
 - Mark task as complete with visual indicator
-
-### Bonus Features Implemented
-
 - Dark mode (persisted locally)
 - Search (title, description, category)
 - Categories
